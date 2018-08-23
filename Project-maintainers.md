@@ -1,5 +1,5 @@
-@coyotesqrl
-@stustison
-@dcruver
-@AzGoalie
-@harrison-tarr
+* [@coyotesqrl](https://github.com/coyotesqrl)
+* [@stustison](https://github.com/@stustison)
+* [@dcruver](https://github.com/@dcruver)
+* [@AzGoalie](https://github.com/@AzGoalie)
+* [@harrison-tarr](https://github.com/@harrison-tarr)
